@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameStoB | Payment</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="GameStoB home">
+        <img class="brand-icon" src="assets/images/logo.png" alt="GameStoB logo">
+        <span>GameStoB<small>Play more. Pay smart.</small></span>
+      </a>
+      <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false">☰ Menu</button>
+      <nav class="nav-menu" id="site-nav">
+        <a href="index.html" class="">Home</a>
+        <a href="catalog.html" class="">Catalog</a>
+        <a href="about.html" class="">About</a>
+        <a href="locations.html" class="">Locations</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="container">
+      <section class="section">
+        <div class="hero-copy page-intro">
+          <span class="badge">Secure Checkout</span>
+          <h1>Complete your order.</h1>
+          <p class="lead">This checkout page opens only from a selected product. The order summary shows the game name and the exact amount due before you submit payment details.</p>
+        </div>
+
+        <div class="checkout-layout">
+          <aside class="summary-card" aria-live="polite">
+            <h2>Order Summary</h2>
+            <div class="summary-image"><img id="selectedGameImage" src="assets/images/logo.png" alt="Selected game cover"></div>
+            <p><span class="summary-label">Game</span><br><strong id="selectedGameName">No game selected</strong></p>
+            <p><span class="summary-label">Amount Due</span><br><strong class="total-due">$<span id="selectedGamePrice">0.00</span></strong></p>
+            <p class="help" id="summaryNote">You will be redirected from the catalog after clicking Buy Now.</p>
+          </aside>
+
+          <div class="form-card">
+            <form data-payment-form>
+              <div class="form-grid">
+                <div class="field full">
+                  <label for="fullName">Full Name</label>
+                  <input id="fullName" type="text" placeholder="Your full name">
+                  <div class="error" id="fullNameError"></div>
+                </div>
+
+                <div class="field">
+                  <label for="email">Email Address</label>
+                  <input id="email" type="email" placeholder="you@example.com">
+                  <div class="error" id="emailError"></div>
+                </div>
+
+                <div class="field">
+                  <label for="cardNumber">Credit Card Number</label>
+                  <input id="cardNumber" type="text" inputmode="numeric" maxlength="19" placeholder="1234123412341234">
+                  <div class="error" id="cardNumberError"></div>
+                </div>
+
+                <div class="field">
+                  <label for="expiry">Expiration Date (scroll to choose the year)</label>
+                  <input id="expiry" type="month">
+                  <div class="error" id="expiryError"></div>
+                </div>
+
+                <div class="field">
+                  <label for="cvv">CVV</label>
+                  <input id="cvv" type="text" inputmode="numeric" maxlength="3" placeholder="123">
+                  <div class="error" id="cvvError"></div>
+                </div>
+
+                <div class="field">
+                  <label for="method">Payment Method</label>
+                  <select id="method">
+                    <option>Credit Card</option>
+                    <option>Debit Card</option>
+                    <option>Digital Wallet</option>
+                    <option>Bank Transfer</option>
+                  </select>
+                </div>
+
+                <div class="field full">
+                  <label for="notes">Order Notes</label>
+                  <textarea id="notes" placeholder="Special instructions, gift message, or account name"></textarea>
+                </div>
+
+                <div class="field-check">
+                  <label class="check-label" for="terms">
+                    <input id="terms" type="checkbox">
+                    <span>I agree to the purchase terms and refund policy.</span>
+                  </label>
+                  <div class="error" id="termsError"></div>
+                </div>
+
+                <div class="field full">
+                  <button class="btn btn-primary" type="submit">Submit Payment</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 GameStoB. Built for a responsive shopping experience.</div>
+      <div>Console • PC • Mobile • Accessories</div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GameStoB | Purchase Successful</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img class="brand-icon" src="assets/images/logo.png" alt="GameStoB logo">
+      <span>GameStoB<small>Play more. Pay smart.</small></span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <section class="section">
+      <div class="form-card" style="max-width:700px;margin:0 auto;text-align:center;padding:40px;">
+        <div style="font-size:70px;">✅</div>
+        <span class="badge">Order Confirmed</span>
+        <h1>Purchase Successful!</h1>
+        <p class="lead">Thank you for your purchase. Your order has been processed successfully.</p>
+
+        <div class="summary-card" style="margin-top:20px;padding:20px;">
+          <h2 id="successGame">Game</h2>
+          <p>Total Paid: <strong>$<span id="successPrice">0.00</span></strong></p>
+        </div>
+
+        <div class="actions" style="justify-content:center;">
+          <a href="catalog.html" class="btn btn-primary">Continue Shopping</a>
+          <a href="index.html" class="btn btn-ghost">Back to Home</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+document.getElementById('successGame').textContent = params.get('game') || 'Game Purchase';
+document.getElementById('successPrice').textContent = params.get('price') || '0.00';
+</script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
